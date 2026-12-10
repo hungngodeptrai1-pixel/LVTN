@@ -1,0 +1,6 @@
+flask
+werkzeug
+netmiko
+numpy
+scikit-learn
+joblib

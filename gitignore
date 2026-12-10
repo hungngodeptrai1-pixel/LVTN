@@ -1,0 +1,14 @@
+.env
+users.json
+secret.key
+dataset*.csv
+iforest_models.joblib
+iforest_meta.json
+soar.db
+soar_events.jsonl
+blocked_ports.json
+ai_thresholds.json
+*.bak
+*.pre_login
+__pycache__/
+models/
